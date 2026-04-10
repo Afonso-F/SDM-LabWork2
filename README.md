@@ -27,15 +27,18 @@ Main – Core simulation logic and system flow
 Bike – Entity (agent) representing items in the production line
 Graphical layout – Visual representation of the production system
 Experiment setup – Configuration for running simulations and analyzing results
+
 📊 Features
 Dynamic simulation of a production line
 Real-time visualization of entity flow
 Configurable system parameters
 Scenario testing for performance evaluation
+
 🛠️ Technologies
 AnyLogic – Simulation modeling software
 Discrete Event Simulation (DES)
 Agent-based modeling concepts
+
 📈 Future Improvements
 Introduce variability in processing times
 Add optimization mechanisms
