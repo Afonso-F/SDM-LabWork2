@@ -10,6 +10,7 @@ Simulate a real-world production line
 Analyze entity flow across multiple stages
 Identify inefficiencies and bottlenecks
 Evaluate system performance under different conditions
+
 ⚙️ Model Description
 
 The simulation represents a production system where entities (bicycles) move through several processing stages:
